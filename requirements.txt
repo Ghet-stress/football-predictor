@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+requests
+scikit-learn
+plotly
+lxml
+beautifulsoup4
+html5lib
+cloudscraper
+matplotlib
